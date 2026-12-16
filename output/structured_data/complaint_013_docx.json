@@ -1,0 +1,27 @@
+{
+  "case": {
+    "customer_name": "Grace Mensah",
+    "email": "grace.mensah@example.com",
+    "phone_number": "555-0233",
+    "complaint_category": "Internet Service",
+    "issue_description": "My internet has been down for four days, and I have not been able to work from home.",
+    "resolution_provided": "No resolution has been provided.",
+    "complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": false,
+    "overall_case_status": "Open"
+  },
+  "customer_email": {
+    "greeting": "Dear Grace Mensah,",
+    "acknowledgment": "I am writing to acknowledge your recent complaint regarding the unavailability of your internet service for four consecutive days. We understand how inconvenient this situation has been for you.",
+    "resolution_or_review": "As of now, there is no resolution provided for your issue. Our team is currently reviewing all relevant documentation and will provide further updates as soon as possible.",
+    "sign_off": "Best regards,\n[Your Name]\n[Your Position]\n[Company Name]"
+  },
+  "case_summary": {
+    "case_overview": "A customer named Grace Mensah is experiencing issues with her home broadband internet service due to the modem showing a sync error for four consecutive days, preventing her from working remotely.",
+    "key_issue": "Modem sync error causing internet outage for four days.",
+    "action_taken": "Two support calls were made on December 2 and December 4, but no specific actions were mentioned beyond scheduling technicians.",
+    "current_status": "Open",
+    "recommended_next_action": "The customer should contact the support team again to request a detailed explanation of why the issue persists and if there are any plans to resolve it soon."
+  }
+}

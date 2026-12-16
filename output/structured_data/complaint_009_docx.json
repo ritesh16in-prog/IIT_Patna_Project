@@ -1,0 +1,27 @@
+{
+  "case": {
+    "customer_name": "James Whitfield",
+    "email": "james.whitfield@example.com",
+    "phone_number": "555-0199",
+    "complaint_category": "Auto Insurance Claim",
+    "issue_description": "Insurance claim for minor rear-end collision damage has been open for over 45 days without an update.",
+    "resolution_provided": "No resolution has been provided.",
+    "complaint": true,
+    "escalation_required": true,
+    "supporting_document_available": false,
+    "overall_case_status": "Open"
+  },
+  "customer_email": {
+    "greeting": "Dear James Whitfield,",
+    "acknowledgment": "We understand your concern regarding the lack of updates on your auto insurance claim. We have reviewed the situation and found it necessary to escalate this matter further.",
+    "resolution_or_review": "This case is currently being reviewed as per our service-level policy. We will provide you with an update shortly.",
+    "sign_off": "Best regards,\n[Your Name]\n[Your Position]\n[Company Name]"
+  },
+  "case_summary": {
+    "case_overview": "A customer named James Whitfield filed an auto insurance claim for a minor rear-end collision that has been unresolved for over 45 days.",
+    "key_issue": "Insufficient communication from the adjuster regarding the claim.",
+    "action_taken": "Escalated the complaint due to lack of progress.",
+    "current_status": "Open",
+    "recommended_next_action": "Review the service-level policy to ensure proper escalation procedures are followed."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "case": {
+    "customer_name": "Daniel Okafor",
+    "email": "daniel.okafor@example.com",
+    "phone_number": "555-0111",
+    "complaint_category": "International Roaming Charges",
+    "issue_description": "Charged 42.50 extra for international roaming that was not used.",
+    "resolution_provided": "Refund of 42.50 issued to the card ending 4417.",
+    "complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": true,
+    "overall_case_status": "Closed"
+  },
+  "customer_email": {
+    "greeting": "Dear Daniel Okafor,",
+    "acknowledgment": "We have received your complaint regarding the international roaming charges you were billed for. The roaming charge of $42.50 has been refunded to the card ending 4417 as per our records.",
+    "resolution_or_review": "The case is now closed.",
+    "sign_off": "Best regards,\n[Your Name]\n[Your Position]\n[Company Name]"
+  },
+  "case_summary": {
+    "case_overview": "A customer named Daniel Okafor complained about being charged 42.50 extra for international roaming he did not use.",
+    "key_issue": "Incorrect international roaming charges were applied.",
+    "action_taken": "The billing team reviewed the complaint and confirmed the charges were incorrect.",
+    "current_status": "The refund of 42.50 was issued to the card ending 4417.",
+    "recommended_next_action": "Monitor the account for any future issues related to international roaming charges."
+  }
+}

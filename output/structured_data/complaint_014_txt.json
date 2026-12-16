@@ -1,0 +1,27 @@
+{
+  "case": {
+    "customer_name": "Victor Alvarez",
+    "email": "victor.alvarez@example.com",
+    "phone_number": "555-0244",
+    "complaint_category": "Deposit Issue",
+    "issue_description": "Rental company kept a 500 deposit for a scratch I did not cause.",
+    "resolution_provided": "On December 1 the company released the 500 deposit after reviewing the inspection report.",
+    "complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": true,
+    "overall_case_status": "Closed"
+  },
+  "customer_email": {
+    "greeting": "Dear Victor Alvarez",
+    "acknowledgment": "We have acknowledged your complaint regarding the retention of a 500 deposit due to a scratch you did not cause. On December 1, we reviewed the inspection report and released the deposit as per our policy.",
+    "resolution_or_review": "The case has been closed.",
+    "sign_off": "Best regards,\n[Your Name]\n[Your Position]\n[Company Name]"
+  },
+  "case_summary": {
+    "case_overview": "A customer named Victor Alvarez complained about a 500 deposit being retained due to a scratch he did not cause during a car rental.",
+    "key_issue": "Deposit retention for non-caused scratches",
+    "action_taken": "The rental company reviewed the inspection report and released the deposit on December 1.",
+    "current_status": "Closed",
+    "recommended_next_action": "Monitor for similar issues and ensure proper documentation and communication."
+  }
+}

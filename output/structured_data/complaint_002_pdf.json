@@ -1,0 +1,27 @@
+{
+  "case": {
+    "customer_name": "Priya Sharma",
+    "email": "priya.sharma@example.com",
+    "phone_number": "555-0122",
+    "complaint_category": "Screen Damage",
+    "issue_description": "Cracked screen and dented corner",
+    "resolution_provided": "No resolution has been provided yet.",
+    "complaint": true,
+    "escalation_required": true,
+    "supporting_document_available": true,
+    "overall_case_status": "Open"
+  },
+  "customer_email": {
+    "greeting": "Dear Priya Sharma",
+    "acknowledgment": "Your complaint regarding a cracked screen and dented corner on your laptop has been acknowledged. We have reviewed the supporting documents you've provided and understand the urgency of the situation.",
+    "resolution_or_review": "We are currently reviewing all available options for addressing this issue. In the meantime, we recommend reaching out directly to our customer service team at [insert phone number] for further assistance.",
+    "sign_off": "Best regards,\n[Your Name]\n[Company Name]"
+  },
+  "case_summary": {
+    "case_overview": "A customer named Priya Sharma reported receiving a laptop with a cracked screen and a dented corner.",
+    "key_issue": "Screen damage and lack of resolution after reporting the issue.",
+    "action_taken": "No resolution was provided, and the customer requested escalation.",
+    "current_status": "Open",
+    "recommended_next_action": "The customer should escalate further to ensure their complaint is addressed."
+  }
+}

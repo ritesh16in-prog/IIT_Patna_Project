@@ -1,0 +1,184 @@
+﻿source_file,processing_status,customer_name,email,phone_number,complaint_category,issue_description,resolution_provided,complaint,escalation_required,supporting_document_available,overall_case_status,customer_email,case_summary,structured_data_path,customer_email_path,case_summary_path,error
+complaint_001.txt,success,Daniel Okafor,daniel.okafor@example.com,555-0111,International Roaming Charges,Charged 42.50 extra for international roaming that was not used.,Refund of 42.50 issued to the card ending 4417.,True,False,True,Closed,"Dear Daniel Okafor,
+
+We have received your complaint regarding the international roaming charges you were billed for. The roaming charge of $42.50 has been refunded to the card ending 4417 as per our records.
+
+The case is now closed.
+
+Best regards,
+[Your Name]
+[Your Position]
+[Company Name]","Case overview: A customer named Daniel Okafor complained about being charged 42.50 extra for international roaming he did not use.
+Key issue: Incorrect international roaming charges were applied.
+Action taken: The billing team reviewed the complaint and confirmed the charges were incorrect.
+Current status: The refund of 42.50 was issued to the card ending 4417.
+Recommended next action: Monitor the account for any future issues related to international roaming charges.",C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\structured_data\complaint_001_txt.json,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\customer_emails\complaint_001_txt.txt,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\case_summaries\complaint_001_txt.txt,
+complaint_002.pdf,success,Priya Sharma,priya.sharma@example.com,555-0122,Screen Damage,Cracked screen and dented corner,No resolution has been provided yet.,True,True,True,Open,"Dear Priya Sharma
+
+Your complaint regarding a cracked screen and dented corner on your laptop has been acknowledged. We have reviewed the supporting documents you've provided and understand the urgency of the situation.
+
+We are currently reviewing all available options for addressing this issue. In the meantime, we recommend reaching out directly to our customer service team at [insert phone number] for further assistance.
+
+Best regards,
+[Your Name]
+[Company Name]","Case overview: A customer named Priya Sharma reported receiving a laptop with a cracked screen and a dented corner.
+Key issue: Screen damage and lack of resolution after reporting the issue.
+Action taken: No resolution was provided, and the customer requested escalation.
+Current status: Open
+Recommended next action: The customer should escalate further to ensure their complaint is addressed.",C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\structured_data\complaint_002_pdf.json,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\customer_emails\complaint_002_pdf.txt,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\case_summaries\complaint_002_pdf.txt,
+complaint_003.docx,success,Lucas Martin,lucas.martin@example.com,555-0133,Payment Error,Cancellation fee not reversed after cancelling membership in writing.,Partial credit of $30.00 approved; remaining $30.00 pending review.,True,False,False,Pending review,"Dear Lucas Martin
+
+We have received your complaint regarding the cancellation fee not being reversed after cancelling your membership in writing. We understand your concern and will be reviewing it further.
+
+A partial credit of $30.00 has been approved; the remaining $30.00 is pending review.
+
+Best regards,
+[Your Name]
+[Your Position]
+[Company Name]","Case overview: A customer named Lucas Martin canceled his fitness center annual membership in writing on October 15th, but was still charged a $60.00 cancellation fee in November.
+Key issue: Cancellation fee not reversed despite providing a 30-day written notice.
+Action taken: The customer received a partial credit of $30.00 for the cancellation fee, while the remaining $30.00 is pending review.
+Current status: Pending review
+Recommended next action: The customer should follow up with the fitness center to clarify the status of their request for the full refund.",C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\structured_data\complaint_003_docx.json,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\customer_emails\complaint_003_docx.txt,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\case_summaries\complaint_003_docx.txt,
+complaint_004.txt,success,Aisha Rahman,aisha.rahman@example.com,555-0144,Debit Card Decline,My debit card was declined at an ATM even though my account had sufficient funds.,The bank found a temporary fraud hold placed on the card. The hold was removed the same day and the card was reactivated.,True,False,False,Closed,"Dear Aisha Rahman
+
+Your complaint regarding your debit card being declined at an ATM despite having sufficient funds has been acknowledged.
+
+The bank identified a temporary fraud hold on your card which was subsequently lifted, allowing you to proceed with withdrawing cash from the ATM.
+
+Thank you for reaching out. We appreciate your patience and understanding.","Case overview: Aisha Rahman's complaint involves her Platinum Checking account where she experienced a debit card decline at an ATM despite having sufficient funds in her account.
+Key issue: Temporary fraud hold on the debit card caused the decline.
+Action taken: The bank identified and resolved the fraudulent hold, removing it immediately.
+Current status: Closed
+Recommended next action: Monitor the account for further issues and consider additional security measures.",C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\structured_data\complaint_004_txt.json,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\customer_emails\complaint_004_txt.txt,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\case_summaries\complaint_004_txt.txt,
+complaint_005.pdf,success,Robert Chen,robert.chen@example.com,555-0155,Baggage Delays,Checked suitcase did not arrive at destination airport.,Delivery has not yet been arranged. Baggage trace file opened.,True,True,True,In progress,"Dear Robert Chen
+
+Your checked suitcase did not arrive at the destination airport as per your complaint dated November 30. We have initiated a baggage tracing process to locate your luggage.
+
+Delivery has not yet been arranged. A baggage trace file has been opened for further investigation.
+
+Thank you for reaching out. Please keep us updated if there are any changes.","Case overview: A customer's checked suitcase did not arrive at their destination airport after a flight from November 30th.
+Key issue: Baggage delay leading to non-delivery of the checked suitcase.
+Action taken: Escalated the complaint to the baggage services manager on December 5th.
+Current status: In progress
+Recommended next action: Continue monitoring the situation for updates regarding the delivery of the suitcase.",C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\structured_data\complaint_005_pdf.json,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\customer_emails\complaint_005_pdf.txt,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\case_summaries\complaint_005_pdf.txt,
+complaint_006.docx,success,Sofia Lopez,sofa.lopez@example.com,555-0166,Subscription Renewal Issue,Automatic renewal of annual plan after cancelling monthly subscription.,No resolution has been provided. The support team has acknowledged the complaint.,True,False,True,Open,"Dear Sofia Lopez
+
+We have received your complaint regarding the automatic renewal of your Team Pro subscription after cancelling your monthly subscription. We acknowledge your concern and will review it promptly.
+
+The support team has confirmed that there is no resolution provided at this time. Your case is currently open.
+
+Best regards,
+[Your Name]
+[Your Position]
+[Company Name]","Case overview: A customer named Sofia Lopez complained about being automatically renewed for an annual plan after cancelling her monthly subscription.
+Key issue: Automatic renewal of annual plan upon cancellation of monthly subscription.
+Action taken: No resolution has been provided; the support team has acknowledged the complaint.
+Current status: Open
+Recommended next action: The customer should contact their bank directly regarding the automatic renewal charges.",C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\structured_data\complaint_006_docx.json,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\customer_emails\complaint_006_docx.txt,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\case_summaries\complaint_006_docx.txt,
+complaint_007.txt,success,Ethan Brooks,athan.brooks@example.com,555-0177,Billing Error,Electricity bill for November is three times higher than usual.,None stated,True,False,False,Open,"Dear Ethan Brooks
+
+We have received your complaint regarding the high electricity bill for November. Your actual meter reading was submitted on November 25th, but it seems there has been no update to your bill.
+
+The case is currently open and we are reviewing all relevant documentation to determine the cause of the discrepancy.
+
+Best regards,
+[Your Name]
+[Your Position]
+[Company Name]","Case overview: A residential customer reports that their November electricity bill is three times higher than usual due to an estimated meter reading instead of an actual reading.
+Key issue: Incorrect billing method leading to excessive charges.
+Action taken: None stated.
+Current status: Open
+Recommended next action: Review the billing process and ensure accurate meter readings are used moving forward.",C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\structured_data\complaint_007_txt.json,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\customer_emails\complaint_007_txt.txt,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\case_summaries\complaint_007_txt.txt,
+complaint_008.pdf,success,Fatima Noor,fatima.noor@example.com,555-0188,Payment Error,Duplicate charges for a single hotel stay.,"Refund initiated, pending card refund.",True,True,True,Escalated to manager,"Dear Fatima Noor,
+
+We have received your complaint regarding duplicate charges for a single hotel stay. We understand the inconvenience this may cause you.
+
+A refund of $389.00 has been initiated, pending the card refund. However, as of now, the refund has not yet appeared on your card.
+
+Thank you for bringing this matter to our attention. Please keep us updated if there are any further developments.","Case overview: A customer named Fatima Noor complained about being charged twice for a single hotel stay at Harbor View Hotel. Two payments totaling $778 were made on her credit card, while the hotel confirmed only one reservation.
+Key issue: Duplicate charges for a single hotel stay.
+Action taken: Escalated the complaint to the hotel manager.
+Current status: Escalated to manager
+Recommended next action: Monitor the refund process and follow up with the hotel management.",C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\structured_data\complaint_008_pdf.json,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\customer_emails\complaint_008_pdf.txt,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\case_summaries\complaint_008_pdf.txt,
+complaint_009.docx,success,James Whitfield,james.whitfield@example.com,555-0199,Auto Insurance Claim,Insurance claim for minor rear-end collision damage has been open for over 45 days without an update.,No resolution has been provided.,True,True,False,Open,"Dear James Whitfield,
+
+We understand your concern regarding the lack of updates on your auto insurance claim. We have reviewed the situation and found it necessary to escalate this matter further.
+
+This case is currently being reviewed as per our service-level policy. We will provide you with an update shortly.
+
+Best regards,
+[Your Name]
+[Your Position]
+[Company Name]","Case overview: A customer named James Whitfield filed an auto insurance claim for a minor rear-end collision that has been unresolved for over 45 days.
+Key issue: Insufficient communication from the adjuster regarding the claim.
+Action taken: Escalated the complaint due to lack of progress.
+Current status: Open
+Recommended next action: Review the service-level policy to ensure proper escalation procedures are followed.",C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\structured_data\complaint_009_docx.json,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\customer_emails\complaint_009_docx.txt,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\case_summaries\complaint_009_docx.txt,
+complaint_010.txt,success,Hannah Kim,hannah.kim@example.com,555-0200,Food Delivery Error,Meal incorrect - vegetarian pasta with no salad.,Credit of $18.75 added to account for incorrect order.,True,False,True,Closed,"Dear Hannah Kim
+
+We apologize for the inconvenience caused by the incorrect food delivery. Your complaint has been acknowledged and we have resolved it as follows:
+
+A credit of $18.75 has been added to your account for the incorrect order.
+
+Best regards,
+[Your Name]
+[Your Position]
+[Company Name]","Case overview: Customer Hannah Kim complained about receiving a vegetarian pasta instead of a salad, resulting in a food delivery error.
+Key issue: Incorrect item received - vegetarian pasta instead of salad.
+Action taken: A credit of $18.75 was added to the customer's account.
+Current status: Closed
+Recommended next action: Monitor the customer's satisfaction level and consider offering additional support if needed.",C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\structured_data\complaint_010_txt.json,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\customer_emails\complaint_010_txt.txt,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\case_summaries\complaint_010_txt.txt,
+complaint_011.txt,success,Nadia Haddad,nadia.haddad@example.com,555-0211,Online Clothing Order,Jacket size mismatch and return portal rejection,None stated,True,False,True,Open,"Dear Nadia Haddad,
+
+We have received your complaint regarding the Jacket you ordered on December 1st. Unfortunately, we were unable to resolve it through our system.
+
+The case is currently open for review.
+
+Best regards,
+[Your Name]
+[Your Position]
+[Company Name]","Case overview: A customer named Nadia Haddad complained about receiving a jacket that was two sizes too small.
+Key issue: Jacket size mismatch and return portal rejection.
+Action taken: None stated.
+Current status: Open
+Recommended next action: Provide a refund for the incorrect size and offer a replacement if possible.",C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\structured_data\complaint_011_txt.json,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\customer_emails\complaint_011_txt.txt,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\case_summaries\complaint_011_txt.txt,
+complaint_012.pdf,success,Kenji Tanaka,kenji.tanaka@example.com,555-0222,International Wire Transfer Service,"A 3,200 wire transfer sent on November 27 has not reached the recipient bank.","The bank has confirmed the funds are held at an intermediary bank. A trace request was filed, but the final delivery date has not been confirmed.",True,True,True,Escalated to supervisor,"Dear Kenji Tanaka
+
+We have received your complaint regarding the international wire transfer service. Your 3,200 wire transfer sent on November 27 has not reached the recipient bank as per our records.
+
+The bank has confirmed the funds are held at an intermediary bank. A trace request was filed, but the final delivery date has not been confirmed yet.
+
+Thank you for bringing this matter to our attention. We will keep you updated on the progress.","Case overview: A customer complaint regarding a 3,200 wire transfer that has not reached the recipient bank since November 27.
+Key issue: Funds have been held at an intermediary bank for an extended period due to delays.
+Action taken: Escalated the case to the payments operations supervisor on December 4.
+Current status: Escalated to supervisor
+Recommended next action: Further investigation into the cause of the delay and potential resolution strategies.",C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\structured_data\complaint_012_pdf.json,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\customer_emails\complaint_012_pdf.txt,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\case_summaries\complaint_012_pdf.txt,
+complaint_013.docx,success,Grace Mensah,grace.mensah@example.com,555-0233,Internet Service,"My internet has been down for four days, and I have not been able to work from home.",No resolution has been provided.,True,False,False,Open,"Dear Grace Mensah,
+
+I am writing to acknowledge your recent complaint regarding the unavailability of your internet service for four consecutive days. We understand how inconvenient this situation has been for you.
+
+As of now, there is no resolution provided for your issue. Our team is currently reviewing all relevant documentation and will provide further updates as soon as possible.
+
+Best regards,
+[Your Name]
+[Your Position]
+[Company Name]","Case overview: A customer named Grace Mensah is experiencing issues with her home broadband internet service due to the modem showing a sync error for four consecutive days, preventing her from working remotely.
+Key issue: Modem sync error causing internet outage for four days.
+Action taken: Two support calls were made on December 2 and December 4, but no specific actions were mentioned beyond scheduling technicians.
+Current status: Open
+Recommended next action: The customer should contact the support team again to request a detailed explanation of why the issue persists and if there are any plans to resolve it soon.",C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\structured_data\complaint_013_docx.json,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\customer_emails\complaint_013_docx.txt,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\case_summaries\complaint_013_docx.txt,
+complaint_014.txt,success,Victor Alvarez,victor.alvarez@example.com,555-0244,Deposit Issue,Rental company kept a 500 deposit for a scratch I did not cause.,On December 1 the company released the 500 deposit after reviewing the inspection report.,True,False,True,Closed,"Dear Victor Alvarez
+
+We have acknowledged your complaint regarding the retention of a 500 deposit due to a scratch you did not cause. On December 1, we reviewed the inspection report and released the deposit as per our policy.
+
+The case has been closed.
+
+Best regards,
+[Your Name]
+[Your Position]
+[Company Name]","Case overview: A customer named Victor Alvarez complained about a 500 deposit being retained due to a scratch he did not cause during a car rental.
+Key issue: Deposit retention for non-caused scratches
+Action taken: The rental company reviewed the inspection report and released the deposit on December 1.
+Current status: Closed
+Recommended next action: Monitor for similar issues and ensure proper documentation and communication.",C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\structured_data\complaint_014_txt.json,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\customer_emails\complaint_014_txt.txt,C:\Users\rkumar22\Desktop\Project\IIT_Patna_Project\output\case_summaries\complaint_014_txt.txt,

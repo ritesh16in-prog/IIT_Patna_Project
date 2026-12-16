@@ -1,0 +1,27 @@
+{
+  "case": {
+    "customer_name": "Robert Chen",
+    "email": "robert.chen@example.com",
+    "phone_number": "555-0155",
+    "complaint_category": "Baggage Delays",
+    "issue_description": "Checked suitcase did not arrive at destination airport.",
+    "resolution_provided": "Delivery has not yet been arranged. Baggage trace file opened.",
+    "complaint": true,
+    "escalation_required": true,
+    "supporting_document_available": true,
+    "overall_case_status": "In progress"
+  },
+  "customer_email": {
+    "greeting": "Dear Robert Chen",
+    "acknowledgment": "Your checked suitcase did not arrive at the destination airport as per your complaint dated November 30. We have initiated a baggage tracing process to locate your luggage.",
+    "resolution_or_review": "Delivery has not yet been arranged. A baggage trace file has been opened for further investigation.",
+    "sign_off": "Thank you for reaching out. Please keep us updated if there are any changes."
+  },
+  "case_summary": {
+    "case_overview": "A customer's checked suitcase did not arrive at their destination airport after a flight from November 30th.",
+    "key_issue": "Baggage delay leading to non-delivery of the checked suitcase.",
+    "action_taken": "Escalated the complaint to the baggage services manager on December 5th.",
+    "current_status": "In progress",
+    "recommended_next_action": "Continue monitoring the situation for updates regarding the delivery of the suitcase."
+  }
+}

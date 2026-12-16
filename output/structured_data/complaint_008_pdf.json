@@ -1,0 +1,27 @@
+{
+  "case": {
+    "customer_name": "Fatima Noor",
+    "email": "fatima.noor@example.com",
+    "phone_number": "555-0188",
+    "complaint_category": "Payment Error",
+    "issue_description": "Duplicate charges for a single hotel stay.",
+    "resolution_provided": "Refund initiated, pending card refund.",
+    "complaint": true,
+    "escalation_required": true,
+    "supporting_document_available": true,
+    "overall_case_status": "Escalated to manager"
+  },
+  "customer_email": {
+    "greeting": "Dear Fatima Noor,",
+    "acknowledgment": "We have received your complaint regarding duplicate charges for a single hotel stay. We understand the inconvenience this may cause you.",
+    "resolution_or_review": "A refund of $389.00 has been initiated, pending the card refund. However, as of now, the refund has not yet appeared on your card.",
+    "sign_off": "Thank you for bringing this matter to our attention. Please keep us updated if there are any further developments."
+  },
+  "case_summary": {
+    "case_overview": "A customer named Fatima Noor complained about being charged twice for a single hotel stay at Harbor View Hotel. Two payments totaling $778 were made on her credit card, while the hotel confirmed only one reservation.",
+    "key_issue": "Duplicate charges for a single hotel stay.",
+    "action_taken": "Escalated the complaint to the hotel manager.",
+    "current_status": "Escalated to manager",
+    "recommended_next_action": "Monitor the refund process and follow up with the hotel management."
+  }
+}

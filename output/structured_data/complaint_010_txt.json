@@ -1,0 +1,27 @@
+{
+  "case": {
+    "customer_name": "Hannah Kim",
+    "email": "hannah.kim@example.com",
+    "phone_number": "555-0200",
+    "complaint_category": "Food Delivery Error",
+    "issue_description": "Meal incorrect - vegetarian pasta with no salad.",
+    "resolution_provided": "Credit of $18.75 added to account for incorrect order.",
+    "complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": true,
+    "overall_case_status": "Closed"
+  },
+  "customer_email": {
+    "greeting": "Dear Hannah Kim",
+    "acknowledgment": "We apologize for the inconvenience caused by the incorrect food delivery. Your complaint has been acknowledged and we have resolved it as follows:",
+    "resolution_or_review": "A credit of $18.75 has been added to your account for the incorrect order.",
+    "sign_off": "Best regards,\n[Your Name]\n[Your Position]\n[Company Name]"
+  },
+  "case_summary": {
+    "case_overview": "Customer Hannah Kim complained about receiving a vegetarian pasta instead of a salad, resulting in a food delivery error.",
+    "key_issue": "Incorrect item received - vegetarian pasta instead of salad.",
+    "action_taken": "A credit of $18.75 was added to the customer's account.",
+    "current_status": "Closed",
+    "recommended_next_action": "Monitor the customer's satisfaction level and consider offering additional support if needed."
+  }
+}

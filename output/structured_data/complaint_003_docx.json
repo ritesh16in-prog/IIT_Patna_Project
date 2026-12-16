@@ -1,0 +1,27 @@
+{
+  "case": {
+    "customer_name": "Lucas Martin",
+    "email": "lucas.martin@example.com",
+    "phone_number": "555-0133",
+    "complaint_category": "Payment Error",
+    "issue_description": "Cancellation fee not reversed after cancelling membership in writing.",
+    "resolution_provided": "Partial credit of $30.00 approved; remaining $30.00 pending review.",
+    "complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": false,
+    "overall_case_status": "Pending review"
+  },
+  "customer_email": {
+    "greeting": "Dear Lucas Martin",
+    "acknowledgment": "We have received your complaint regarding the cancellation fee not being reversed after cancelling your membership in writing. We understand your concern and will be reviewing it further.",
+    "resolution_or_review": "A partial credit of $30.00 has been approved; the remaining $30.00 is pending review.",
+    "sign_off": "Best regards,\n[Your Name]\n[Your Position]\n[Company Name]"
+  },
+  "case_summary": {
+    "case_overview": "A customer named Lucas Martin canceled his fitness center annual membership in writing on October 15th, but was still charged a $60.00 cancellation fee in November.",
+    "key_issue": "Cancellation fee not reversed despite providing a 30-day written notice.",
+    "action_taken": "The customer received a partial credit of $30.00 for the cancellation fee, while the remaining $30.00 is pending review.",
+    "current_status": "Pending review",
+    "recommended_next_action": "The customer should follow up with the fitness center to clarify the status of their request for the full refund."
+  }
+}

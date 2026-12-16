@@ -1,0 +1,5 @@
+Case overview: A customer named Grace Mensah is experiencing issues with her home broadband internet service due to the modem showing a sync error for four consecutive days, preventing her from working remotely.
+Key issue: Modem sync error causing internet outage for four days.
+Action taken: Two support calls were made on December 2 and December 4, but no specific actions were mentioned beyond scheduling technicians.
+Current status: Open
+Recommended next action: The customer should contact the support team again to request a detailed explanation of why the issue persists and if there are any plans to resolve it soon.

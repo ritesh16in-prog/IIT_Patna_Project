@@ -1,0 +1,27 @@
+{
+  "case": {
+    "customer_name": "Ethan Brooks",
+    "email": "athan.brooks@example.com",
+    "phone_number": "555-0177",
+    "complaint_category": "Billing Error",
+    "issue_description": "Electricity bill for November is three times higher than usual.",
+    "resolution_provided": "None stated",
+    "complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": false,
+    "overall_case_status": "Open"
+  },
+  "customer_email": {
+    "greeting": "Dear Ethan Brooks",
+    "acknowledgment": "We have received your complaint regarding the high electricity bill for November. Your actual meter reading was submitted on November 25th, but it seems there has been no update to your bill.",
+    "resolution_or_review": "The case is currently open and we are reviewing all relevant documentation to determine the cause of the discrepancy.",
+    "sign_off": "Best regards,\n[Your Name]\n[Your Position]\n[Company Name]"
+  },
+  "case_summary": {
+    "case_overview": "A residential customer reports that their November electricity bill is three times higher than usual due to an estimated meter reading instead of an actual reading.",
+    "key_issue": "Incorrect billing method leading to excessive charges.",
+    "action_taken": "None stated.",
+    "current_status": "Open",
+    "recommended_next_action": "Review the billing process and ensure accurate meter readings are used moving forward."
+  }
+}

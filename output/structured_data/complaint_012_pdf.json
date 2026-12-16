@@ -1,0 +1,27 @@
+{
+  "case": {
+    "customer_name": "Kenji Tanaka",
+    "email": "kenji.tanaka@example.com",
+    "phone_number": "555-0222",
+    "complaint_category": "International Wire Transfer Service",
+    "issue_description": "A 3,200 wire transfer sent on November 27 has not reached the recipient bank.",
+    "resolution_provided": "The bank has confirmed the funds are held at an intermediary bank. A trace request was filed, but the final delivery date has not been confirmed.",
+    "complaint": true,
+    "escalation_required": true,
+    "supporting_document_available": true,
+    "overall_case_status": "Escalated to supervisor"
+  },
+  "customer_email": {
+    "greeting": "Dear Kenji Tanaka",
+    "acknowledgment": "We have received your complaint regarding the international wire transfer service. Your 3,200 wire transfer sent on November 27 has not reached the recipient bank as per our records.",
+    "resolution_or_review": "The bank has confirmed the funds are held at an intermediary bank. A trace request was filed, but the final delivery date has not been confirmed yet.",
+    "sign_off": "Thank you for bringing this matter to our attention. We will keep you updated on the progress."
+  },
+  "case_summary": {
+    "case_overview": "A customer complaint regarding a 3,200 wire transfer that has not reached the recipient bank since November 27.",
+    "key_issue": "Funds have been held at an intermediary bank for an extended period due to delays.",
+    "action_taken": "Escalated the case to the payments operations supervisor on December 4.",
+    "current_status": "Escalated to supervisor",
+    "recommended_next_action": "Further investigation into the cause of the delay and potential resolution strategies."
+  }
+}

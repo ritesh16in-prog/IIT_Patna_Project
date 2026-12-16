@@ -1,0 +1,27 @@
+{
+  "case": {
+    "customer_name": "Sofia Lopez",
+    "email": "sofa.lopez@example.com",
+    "phone_number": "555-0166",
+    "complaint_category": "Subscription Renewal Issue",
+    "issue_description": "Automatic renewal of annual plan after cancelling monthly subscription.",
+    "resolution_provided": "No resolution has been provided. The support team has acknowledged the complaint.",
+    "complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": true,
+    "overall_case_status": "Open"
+  },
+  "customer_email": {
+    "greeting": "Dear Sofia Lopez",
+    "acknowledgment": "We have received your complaint regarding the automatic renewal of your Team Pro subscription after cancelling your monthly subscription. We acknowledge your concern and will review it promptly.",
+    "resolution_or_review": "The support team has confirmed that there is no resolution provided at this time. Your case is currently open.",
+    "sign_off": "Best regards,\n[Your Name]\n[Your Position]\n[Company Name]"
+  },
+  "case_summary": {
+    "case_overview": "A customer named Sofia Lopez complained about being automatically renewed for an annual plan after cancelling her monthly subscription.",
+    "key_issue": "Automatic renewal of annual plan upon cancellation of monthly subscription.",
+    "action_taken": "No resolution has been provided; the support team has acknowledged the complaint.",
+    "current_status": "Open",
+    "recommended_next_action": "The customer should contact their bank directly regarding the automatic renewal charges."
+  }
+}

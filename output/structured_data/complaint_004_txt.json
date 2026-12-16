@@ -1,0 +1,27 @@
+{
+  "case": {
+    "customer_name": "Aisha Rahman",
+    "email": "aisha.rahman@example.com",
+    "phone_number": "555-0144",
+    "complaint_category": "Debit Card Decline",
+    "issue_description": "My debit card was declined at an ATM even though my account had sufficient funds.",
+    "resolution_provided": "The bank found a temporary fraud hold placed on the card. The hold was removed the same day and the card was reactivated.",
+    "complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": false,
+    "overall_case_status": "Closed"
+  },
+  "customer_email": {
+    "greeting": "Dear Aisha Rahman",
+    "acknowledgment": "Your complaint regarding your debit card being declined at an ATM despite having sufficient funds has been acknowledged.",
+    "resolution_or_review": "The bank identified a temporary fraud hold on your card which was subsequently lifted, allowing you to proceed with withdrawing cash from the ATM.",
+    "sign_off": "Thank you for reaching out. We appreciate your patience and understanding."
+  },
+  "case_summary": {
+    "case_overview": "Aisha Rahman's complaint involves her Platinum Checking account where she experienced a debit card decline at an ATM despite having sufficient funds in her account.",
+    "key_issue": "Temporary fraud hold on the debit card caused the decline.",
+    "action_taken": "The bank identified and resolved the fraudulent hold, removing it immediately.",
+    "current_status": "Closed",
+    "recommended_next_action": "Monitor the account for further issues and consider additional security measures."
+  }
+}

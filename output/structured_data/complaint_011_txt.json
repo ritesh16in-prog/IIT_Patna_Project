@@ -1,0 +1,27 @@
+{
+  "case": {
+    "customer_name": "Nadia Haddad",
+    "email": "nadia.haddad@example.com",
+    "phone_number": "555-0211",
+    "complaint_category": "Online Clothing Order",
+    "issue_description": "Jacket size mismatch and return portal rejection",
+    "resolution_provided": "None stated",
+    "complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": true,
+    "overall_case_status": "Open"
+  },
+  "customer_email": {
+    "greeting": "Dear Nadia Haddad,",
+    "acknowledgment": "We have received your complaint regarding the Jacket you ordered on December 1st. Unfortunately, we were unable to resolve it through our system.",
+    "resolution_or_review": "The case is currently open for review.",
+    "sign_off": "Best regards,\n[Your Name]\n[Your Position]\n[Company Name]"
+  },
+  "case_summary": {
+    "case_overview": "A customer named Nadia Haddad complained about receiving a jacket that was two sizes too small.",
+    "key_issue": "Jacket size mismatch and return portal rejection.",
+    "action_taken": "None stated.",
+    "current_status": "Open",
+    "recommended_next_action": "Provide a refund for the incorrect size and offer a replacement if possible."
+  }
+}
