@@ -1,0 +1,18 @@
+Customer name: Daniel Okafor
+Contact information:
+  Email: daniel.okafor@example.com
+  Phone: 555-0111
+Product/service involved: Mobile phone plan (Unlimited Plus)
+Complaint description:
+I was charged 42.50 extra on my latest bill for international roaming that I did not use.
+Issue details:
+Roaming charges appeared on my bill for dates when I was in the country. I called the
+billing team on November 28 and was told a review would take 5 business days.
+Resolution provided:
+On December 2 the billing team confirmed the roaming charge was incorrect and a refund of
+42.50 was issued to the card ending 4417.
+Escalation information:
+Not escalated. Customer accepted the refund.
+Supporting information:
+Customer provided a copy of the November bill and a screenshot of the roaming charge.
+Current case status: Closed

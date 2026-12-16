@@ -1,0 +1,17 @@
+Customer name: Ethan Brooks
+Contact information:
+  Email: ethan.brooks@example.com
+  Phone: 555-0177
+Product/service involved: Residential electricity account
+Complaint description:
+My electricity bill for November is three times higher than my usual monthly amount.
+Issue details:
+The bill is based on an estimated meter reading. I submitted my actual meter reading on
+November 25, but the bill has not been updated.
+Resolution provided:
+None stated.
+Escalation information:
+Not escalated.
+Supporting information:
+No supporting documents were provided with the complaint.
+Current case status: Open

@@ -1,0 +1,17 @@
+Customer name: Nadia Haddad
+Contact information:
+  Email: nadia.haddad@example.com
+  Phone: 555-0211
+Product/service involved: Online clothing order (Order #OC-40821)
+Complaint description:
+The jacket I received is two sizes too small, and the return portal rejects my request.
+Issue details:
+I ordered a medium jacket on December 1 and received a small. I tried to start a return
+on December 3, but the portal shows the order as ineligible.
+Resolution provided:
+None stated.
+Escalation information:
+Not escalated.
+Supporting information:
+Customer has attached photos of the jacket label and the order confirmation.
+Current case status: Open

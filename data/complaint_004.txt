@@ -1,0 +1,18 @@
+Customer name: Aisha Rahman
+Contact information:
+  Email: aisha.rahman@example.com
+  Phone: 555-0144
+Product/service involved: Debit card (Platinum Checking account)
+Complaint description:
+My debit card was declined at an ATM even though my account had sufficient funds.
+Issue details:
+The decline happened on December 3 at about 6:10 PM. The bank app still showed the
+balance as available. I was unable to withdraw cash for an urgent expense.
+Resolution provided:
+The bank found a temporary fraud hold placed on the card. The hold was removed the same
+day and the card was reactivated.
+Escalation information:
+Not escalated.
+Supporting information:
+No supporting documents were provided.
+Current case status: Closed

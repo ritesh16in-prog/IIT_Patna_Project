@@ -1,0 +1,18 @@
+Customer name: Hannah Kim
+Contact information:
+  Email: hannah.kim@example.com
+  Phone: 555-0200
+Product/service involved: Food delivery order (Order #FD-90317)
+Complaint description:
+The meal I ordered was incorrect and one of the items was missing.
+Issue details:
+I ordered a vegetarian pasta and a side salad on December 4. I received a meat pasta
+and no salad. The restaurant was contacted, but the courier had already left.
+Resolution provided:
+A credit of 18.75 was added to the customer's account on December 4 for the incorrect
+order.
+Escalation information:
+Not escalated.
+Supporting information:
+Customer uploaded a photo of the delivered meal and the order receipt.
+Current case status: Closed

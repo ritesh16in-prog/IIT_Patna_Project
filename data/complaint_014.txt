@@ -1,0 +1,18 @@
+Customer name: Victor Alvarez
+Contact information:
+  Email: victor.alvarez@example.com
+  Phone: 555-0244
+Product/service involved: Car rental (Booking #CR-66019)
+Complaint description:
+The rental company kept a 500 deposit for a scratch I did not cause.
+Issue details:
+I returned the vehicle on November 22 and was shown a photo of a scratch on the rear
+bumper. The return inspection report I received did not mention any damage.
+Resolution provided:
+On December 1 the company released the 500 deposit after reviewing the inspection
+report.
+Escalation information:
+Not escalated.
+Supporting information:
+Customer provided the signed return inspection form and the pickup photos.
+Current case status: Closed
