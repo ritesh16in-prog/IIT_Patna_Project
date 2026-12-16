@@ -12,7 +12,9 @@ service, use Ollama, or use the OpenAI API.
 - Python 3.10 or newer
 - A CPU-compatible PyTorch installation
 - The model files in `models/Qwen2.5-1.5B-Instruct` (or another local model
-  folder configured with `HF_MODEL`)
+  folder configured with `HF_MODEL`); see "Download the model" below
+- Python packages from `requirements.txt` (pydantic, python-dotenv, pypdf,
+  python-docx, torch, transformers, huggingface_hub)
 - Enough memory for the selected model (the default 1.5B model needs several GB)
 
 ## Setup and run
@@ -23,6 +25,23 @@ py -m venv .venv
 py -m pip install torch --index-url https://download.pytorch.org/whl/cpu
 py -m pip install -r requirements.txt
 py main.py
+```
+
+### Download the model
+
+The `models/` folder is not stored in git (the weights are about 3 GB). Download
+it once before running:
+
+```powershell
+py -m pip install -r requirements.txt
+huggingface-cli download Qwen/Qwen2.5-1.5B-Instruct --local-dir models/Qwen2.5-1.5B-Instruct
+```
+
+Alternatively, use Python:
+
+```python
+from huggingface_hub import snapshot_download
+snapshot_download("Qwen/Qwen2.5-1.5B-Instruct", local_dir="models/Qwen2.5-1.5B-Instruct")
 ```
 
 Ensure the model files are already available locally before running the
